@@ -1,0 +1,29 @@
+{
+  "name": "api-jsdoc",
+  "version": "1.0.0",
+  "description": "A Web API documentation generator for endpoints.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FFFFFF/api-jsdoc.git"
+  },
+  "author": "FFFFFF",
+  "license": "Apache-2.0",
+  "keywords": [
+    "jsdoc",
+    "doc",
+    "docs",
+    "documentation",
+    "generator",
+    "doc-api",
+    "api",
+    "rest",
+    "restful"
+  ],
+  "files": [
+    "events.js",
+    "tags.js"
+  ],
+  "dependencies": {
+    "docdash": "github:ffffff/docdash"
+  }
+}
